@@ -6,6 +6,7 @@ import {
   Calendar,
   ClipboardList,
   User,
+  MapPin,
 } from "lucide-react-native";
 
 export default function TabsLayout() {
@@ -40,6 +41,13 @@ export default function TabsLayout() {
         options={{
           title: "Search",
           tabBarIcon: ({ color, size }) => <Search color={color} size={size} />,
+        }}
+      />
+      <Tabs.Screen
+        name="Services"
+        options={{
+          title: "Services",
+          tabBarIcon: ({ color, size }) => <MapPin color={color} size={size} />,
         }}
       />
       <Tabs.Screen
